@@ -1,0 +1,10 @@
+{
+  "launcher": {
+    "type": "SCRIPT",
+    "target": "abrir-navaja.ps1",
+    "args": [],
+    "openUrl": "http://localhost:8101/",
+    "waitSeconds": 20,
+    "stopArgs": ["-Parar"]
+  }
+}
